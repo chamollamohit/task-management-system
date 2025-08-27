@@ -5,15 +5,21 @@ export const authContext = createContext();
 
 function AuthContextProvider({ children }) {
     const [userData, setUserData] = useState(null);
-    
+
     useEffect(() => {
-        // setLocalStorage()
+        const storedData = getLocalStorage();
+        if (!storedData.employeData && !storedData.adminData) {
+            setLocalStorage();
+        }
+    }, []);
+
+    useEffect(() => {
         const { employeData, adminData } = getLocalStorage();
         setUserData({ employeData, adminData });
     }, []);
 
     return (
-        <authContext.Provider value={{userData, setUserData}}>
+        <authContext.Provider value={{ userData, setUserData }}>
             {children}
         </authContext.Provider>
     );
