@@ -4,10 +4,10 @@ import CreateTask from "./Dashboard/Admin-Dashboard/CreateTask";
 import DashboardTile from "./Dashboard/Employe-Dashboard/DashboardTile";
 import EmployeDashboard from "./Dashboard/Employe-Dashboard/EmployeDashboard";
 import Header from "./Dashboard/Header";
-import AcceptedTask from "./TaskList/acceptedTask";
+import AcceptedTask from "./TaskList/AcceptedTask";
 import CompletedTask from "./TaskList/CompletedTask";
 import FailedTask from "./TaskList/FailedTask";
-import NewTask from "./TaskList/newTask";
+import NewTask from "./TaskList/NewTask";
 import TaskList from "./TaskList/TaskList";
 
 
