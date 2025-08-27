@@ -1,5 +1,5 @@
 import React, { createContext, useEffect, useState } from "react";
-import { getLocalStorage, setLocalStorage } from "../Utils/localStorage";
+import { getLocalStorage, setLocalStorage } from "../Utils/LocalStorage";
 
 export const authContext = createContext();
 
