@@ -1,6 +1,5 @@
 import React, { useContext, useEffect, useState } from "react";
 import { AdminDashboard, EmployeDashboard, Login } from "./Componenets/";
-import { setLocalStorage } from "./Utils/localStorage";
 import { authContext } from "./Context/AuthContext";
 
 function App() {
